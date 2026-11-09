@@ -3,9 +3,8 @@
 </h1>
 
 ### Junior Full-Stack Developer and final-year student at the Faculty of Organizational Sciences with experience building full-stack and client-server applications.
-### Experienced with React, Next.js, Node.js, Express, Java, and relational & non-relational databases including PostgreSQL, MySQL, and MongoDB. I have also developed multi-threaded Java applications using sockets and Swing, which strengthened my understanding of OOP and software design.
-### I am currently learning how to combine my Java and JavaScript skills to build complete full-stack applications with Spring Boot, Hibernate, and React.
-### Alongside this, I am actively working on PERN and MERN stack projects to further expand and improve my skills in that area.
+### Experienced with React, Next.js, Node.js, Express, Java, and relational and non-relational databases including PostgreSQL, MySQL, and MongoDB. I have also developed multi-threaded Java applications using Sockets and Swing, which strengthened my understanding of Object-Oriented Programming and software design.
+### Actively developing new PERN and MERN stack projects to upgrade my skills in that area even further
 
 <br>
 
