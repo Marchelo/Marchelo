@@ -2,8 +2,8 @@
     <img src="https://readme-typing-svg.herokuapp.com/?font=Inter&size=48&center=true&vCenter=true&width=500&height=70&color=52f52a&duration=4000&lines=Hi+There!+👋;+I'm+Luka;" />
 </h1>
 
-### Junior Full-Stack Developer and final-year student at the Faculty of Organizational Sciences with experience building full-stack and client-server applications.
-### Experienced with React, Next.js, Node.js, Express, Java, and relational and non-relational databases including PostgreSQL, MySQL, and MongoDB. I have also developed multi-threaded Java applications using Sockets and Swing, which strengthened my understanding of Object-Oriented Programming and software design.
+### Junior Full-Stack Developer with a Bachelor's degree in Information Systems and Technologies from the Faculty of Organizational Sciences with experience building full-stack and client-server applications.
+### Experienced with JavaScript, TypeScript, React, Node.js, Express.js, Java, and relational and non-relational databases including PostgreSQL, MySQL, and MongoDB. I have also developed multi-threaded Java applications using Sockets and Swing, which strengthened my understanding of Object-Oriented Programming and software design.
 ### Actively developing new PERN and MERN stack projects to upgrade my skills in that area even further
 
 <br>
